@@ -42,9 +42,9 @@
 在 DSH 的 Plugins 页面（或 `plugin_manager` 的 `install_bundle`）里填下列任一 spec：
 
 ```
-github:<用户名>/dsh-preset-studio            # 跟默认分支
-github:<用户名>/dsh-preset-studio#v0.1.0     # 钉版本（推荐）
-git+https://github.com/<用户名>/dsh-preset-studio.git
+github:adc5555/dsh-preset-studio#v0.1.0     # 钉版本（推荐）
+github:adc5555/dsh-preset-studio            # 跟默认分支
+git+https://github.com/adc5555/dsh-preset-studio.git
 link:C:/path/to/dsh-preset-studio            # 本地开发
 ```
 
