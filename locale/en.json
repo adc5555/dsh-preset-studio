@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Preset Studio",
+    "description": "Create Agent presets from the left rail: pick a template, name it, and the plugin writes the declaration into the profile patch."
+  }
+}

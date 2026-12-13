@@ -1,0 +1,3 @@
+- insert:
+    - id: preset-studio
+      name: '@local/dsh-preset-studio'

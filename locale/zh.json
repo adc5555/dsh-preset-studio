@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "预设工作室",
+    "description": "在左侧工具区新建 Agent 预设：选模板、填名称，声明由插件写进 profile 补丁。"
+  }
+}

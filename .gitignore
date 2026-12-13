@@ -1,0 +1,5 @@
+node_modules/
+*.tgz
+.dsh-preset-studio/
+.DS_Store
+Thumbs.db
